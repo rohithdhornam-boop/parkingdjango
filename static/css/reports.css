@@ -1,0 +1,197 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+}
+
+/* Topbar FULL WIDTH */
+.topbar {
+  height: 60px;
+  width: 100%;
+  background: #343a40;
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+/* Sidebar BELOW topbar */
+.sidebar {
+  width: 240px;
+  height: calc(100vh - 60px);
+  background: #2f3640;
+
+  position: fixed;
+  top: 60px;
+  left: 0;
+  padding-top: 10px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 20px;
+  color: #cfd8dc;
+  text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar .active {
+  background: #0d6efd;
+  color: #fff;
+}
+.car{
+    color: #0d6efd;
+}
+
+/* MAIN CONTENT */
+.col-12.col-md-9.col-lg-10 {
+    margin-left: 220px;
+    margin-top: 80px;
+    padding: 25px !important;
+}
+
+/* CARD */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    background: #fff;
+}
+
+.card-header {
+    background: #0d6efd;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 15px;
+}
+
+/* FORM */
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.form-control {
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+/* BUTTON */
+.btn-info {
+    background: #0d6efd;
+    border: none;
+    color: white;
+    height: 45px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-info:hover {
+    background: #0b5ed7;
+}
+
+/* SEARCH */
+#searchInput {
+    margin-left: 15px;
+    max-width: 300px;
+}
+
+/* TABLE */
+.table {
+    margin-top: 10px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #0d6efd;
+    color: white;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    padding: 14px;
+}
+
+.table tbody tr:hover {
+    background: #f1f5f9;
+    transition: 0.3s;
+}
+
+/* STATUS */
+.bg-leaved {
+    background: #dc3545;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.badge-parked {
+    background: #198754;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+
+    .col-12.col-md-9.col-lg-10 {
+        margin-left: 70px;
+        padding: 15px !important;
+    }
+
+    #searchInput {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}    
+/* Collapsed Sidebar */
+.sidebar.collapsed {
+    width: 70px;
+}
+
+/* Hide text, show only icons */
+.sidebar.collapsed a {
+    font-size: 0;
+    text-align: center;
+}
+
+.sidebar.collapsed a i {
+    font-size: 18px;
+}
+
+/* Adjust main content */
+.main.collapsed {
+    margin-left: 70px;
+}
+
+/* Smooth transition */
+.sidebar,
+.main {
+    transition: all 0.3s ease;
+}
+
+

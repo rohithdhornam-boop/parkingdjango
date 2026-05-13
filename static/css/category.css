@@ -1,0 +1,105 @@
+ body {
+  background-color: #f5f6fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  height: calc(100vh - 60px); /* updated */
+  background: #2f3640;
+  color: white;
+  position: fixed;
+
+  top: 60px; /* push below topbar */
+  left: 0;
+}
+
+.car {
+  color: #0d6efd;
+}
+
+.sidebar h4 {
+  padding: 15px;
+}
+
+.sidebar a {
+  display: block;
+  color: #ccc;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #0d6efd;
+  color: white;
+}
+
+/* Topbar */
+.topbar {
+  /* REMOVED margin-left */
+  width: 100%;              /* full width */
+  height: 60px;             /* fixed height */
+
+  background: #343a40;
+  color: white;
+
+  padding: 0 20px;          /* cleaner spacing */
+  display: flex;
+  align-items: center;      /* vertical center */
+  justify-content: space-between;
+
+  position: fixed;          /* stay on top */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+    
+.content {
+  margin-top: 60px;   /* below topbar */
+  margin-left: 220px; /* beside sidebar */
+  padding: 20px;
+}
+
+    .card {
+      border-radius: 5px;
+    }
+
+    .table td, .table th {
+      vertical-align: middle;
+    }
+
+    .status {
+      padding: 4px 10px;
+      border-radius: 20px;
+      color: #fff;
+      font-size: 12px;
+    }
+
+    .active-status {
+      background: green;
+    }
+
+    .btn-sm i {
+      font-size: 12px;
+    }
+
+    /* Collapsed Sidebar */
+.sidebar.collapsed {
+  width: 70px;
+}
+
+/* Hide text when collapsed */
+.sidebar.collapsed a {
+  text-align: center;
+  font-size: 0;
+}
+
+.sidebar.collapsed a i {
+  font-size: 18px;
+}
+
+/* Adjust content when collapsed */
+.content.collapsed {
+  margin-left: 70px;
+}
